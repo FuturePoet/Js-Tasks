@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f3f3;
+        }
+        input {
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 200px;
+        }
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+        }
+        table, th, td {
+            border: 3px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+            
+          .box{
+            background-color: #f9d0d0; padding: 20px; border-radius: 5px; box-shadow: 0 0 10px rgba(255,255,255,0.1);
+            width:max-content;
+          }
+        .darkModeBtn {
+            background-color: #121212;
+            color: #f4efef;
+            margin-bottom: 20px;
+            border-radius: 75%;
+            width: 50px;
+            height: 50px;
+            text-align: center;
+            font-size: 8px;
+          
+          .box{
+            background-color: #333333; padding: 20px; border-radius: 5px; box-shadow: 0 0 10px rgba(255,255,255,0.1);
+            width:max-content;
+
+          }
+          input{
+            background-color: #171717; color: #d6d0d0;
+          }
+          h2{
+            color: #ffffff;
+            font-size: 18px;
+            text-align: left;
+         }
+         th{
+            color: black;
+         }
+        
+        }
+    </style>
+</head>
+<body>
+<button id="darkModeBtn" class="darkModeBtn">Toggle Dark Mode</button><br><br>
+<div class="box">
+    <input type="text" id="Name" placeholder="Enter Student Name" required><br>
+    <span id="nameError" class="error"></span><br><br>
+    <input type="text" id="Age" placeholder="Enter Student Age" required><br>
+    <span id="ageError" class="error"></span><br><br>
+
+    <button id="addStudentBtn">Add Student </button><br><br>
+    <table id="studentTable">
+        <tr>
+            
+        </tr>
+    </table>
+</div>
+<script src="script4.js"></script>
+</body>
+</html>
